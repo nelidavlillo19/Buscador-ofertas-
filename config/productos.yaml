@@ -55,6 +55,160 @@ categorias:
     incluir_tambien: [mochila, baston, bastón]
     excluir: [perro, mascota, juguete, macetero, libro]
 
+  # ---------- 🎁 Regalos (lista de diciembre). Juguetes para varias edades. ----------
+  spiderman:
+    nombre: 🎁 Spiderman (juguetes, máscara, reloj, ropa)
+    buscar: [spiderman, juguete spiderman, figura spiderman, mascara spiderman, reloj spiderman, pijama spiderman]
+    incluir: [spiderman, spider-man, spider man, hombre araña, hombre arana, spidey]
+    excluir: &textiles_hogar [plumon, plumón, sabana, sábana, cortina, cojin, cojín, toalla, cubrecama, funda, frazada]
+
+  superheroes:
+    nombre: 🎁 Superhéroes y Batman
+    buscar: [batman juguete, superheroes juguete, figura avengers, mascara superheroe, juguete marvel]
+    incluir: [batman, superheroe, superhéroe, avengers, hulk, iron man, capitan america, capitán américa, superman,
+              marvel, black panther, flash]
+    incluir_tambien: [figura, juguete, mascara, máscara, disfraz, vehiculo, vehículo, set, muñeco, muneco, lanzador,
+                      guante, reloj, pijama, polera, baticueva, batimovil, batimóvil, lego]
+    excluir: *textiles_hogar
+
+  munecas:
+    nombre: 🎁 Muñecas, Barbie, bebés y accesorios (coche, ropa, casa)
+    buscar: [muñeca, barbie, barbie y ken, baby alive, bebe reborn, coche de muñeca, accesorios para muñeca,
+             casa de muñecas]
+    incluir: [muñeca, muneca, barbie, baby alive, reborn, bebote, coche para muñeca, coche de muñeca, polly pocket]
+    excluir: [nenuco, para perro, mascota, disfraz adulto]
+
+  maquillaje_ninas:
+    nombre: 🎁 Set y maleta de maquillaje para niñas
+    buscar: [set maquillaje niña, maleta de maquillaje niña, maquillaje infantil, kit maquillaje niñas,
+             set de belleza niña]
+    incluir: [maquillaje, makeup, belleza, labial, cosmetico, cosmético, sombras, uñas]
+    incluir_tambien: &ninas [niña, nina, niñas, ninas, infantil, kids, girl, girls, juguete, barbie, frozen, princesa,
+                             disney, shimmer, unicornio]
+
+  accesorios_ninas:
+    nombre: 🎁 Carteras, perfumes y espejos para niñas
+    buscar: [cartera niña, perfume niña, colonia niña, espejo niña, bolso niña]
+    incluir: [cartera, bolso, perfume, colonia, espejo]
+    incluir_tambien: *ninas
+    excluir: [mochila escolar]
+
+  pulseras_collares:
+    nombre: 🎁 Set para hacer pulseras y collares
+    buscar: [set para hacer pulseras, kit pulseras niña, set collares niña, kit bisuteria infantil,
+             kit para hacer joyas niña]
+    incluir: [pulsera, pulseras, collar, collares, bisuteria, bisutería, joyeria, joyería, abalorio, mostacilla, cuentas]
+    incluir_tambien: [set, kit, hacer, crea, diy, manualidad, niña, nina, infantil]
+    excluir: [perro, mascota, gato]
+
+  autos_juguete:
+    nombre: 🎁 Autos, camiones, motos, retroexcavadoras y pistas de juguete
+    buscar: [autos de juguete, camion de juguete, retroexcavadora juguete, pista de autos, hot wheels,
+             moto de juguete, auto a control remoto]
+    incluir: [auto, autos, camion, camión, retroexcavadora, excavadora, grua, grúa, tractor, moto, pista, hot wheels,
+              matchbox, vehiculo, vehículo, carro]
+    incluir_tambien: [juguete, hot wheels, matchbox, control remoto, escala, pista, infantil, niño, nino, kids,
+                      die cast, set, montable]
+    excluir: [asiento, silla de auto, alfombra, cargador, soporte, repuesto, cubre, organizador, espejo retrovisor,
+              para perro, mascota, mario kart]
+
+  pelotas:
+    nombre: 🎁 Pelotas
+    buscar: [pelota niño, pelota de futbol infantil, balon niño, pelota infantil]
+    incluir: [pelota, balon, balón]
+    excluir: [perro, mascota, gato, pilates, yoga, golf, tenis de mesa, ping pong, antiestres]
+
+  juegos_encaje:
+    nombre: 🎁 Juegos de encaje y figuras
+    buscar: [juego de encaje, encaje de figuras, juguete encajable, cubo de encaje, clasificador de formas]
+    incluir: [encaje, encajable, encajar, ensartable, clasificador de formas, apilable, sorter]
+
+  juguetes_sensoriales:
+    nombre: 🎁 Juguetes sensoriales
+    buscar: [juguete sensorial, juguetes sensoriales, fidget, pop it, tablero sensorial, busy board]
+    incluir: [sensorial, sensoriales, fidget, pop it, squishy, busy board, tablero de actividades, montessori]
+
+  herramientas_juguete:
+    nombre: 🎁 Set de herramientas de juguete
+    buscar: [set herramientas juguete, banco de herramientas niño, caja de herramientas infantil]
+    incluir: [herramienta, herramientas]
+    incluir_tambien: [juguete, niño, nino, infantil, kids, junior, didactic, didáctic]
+
+  camara_infantil:
+    nombre: 🎁 Cámara de fotos para niños
+    buscar: [camara de fotos niños, camara infantil, camara instantanea niños, camara digital niños]
+    incluir: [camara, cámara]
+    incluir_tambien: [niño, nino, niña, nina, niños, ninos, infantil, kids, juguete]
+    excluir: [seguridad, vigilancia, wifi, monitor, retroceso, auto, ip]
+
+  peluche_navidad:
+    nombre: 🎁 Peluches de Santa y navideños
+    buscar: [peluche santa, peluche viejito pascuero, peluche navideño, peluche reno]
+    incluir: [santa, viejito pascuero, navideño, navideno, navidad, reno, grinch]
+    incluir_tambien: [peluche]
+
+  peluche_dumpling:
+    nombre: 🎁 Dumpling (peluche)
+    buscar: [dumpling peluche, peluche dumpling, dumpling]
+    incluir: [dumpling]
+    excluir: [maquina, máquina, molde, vaporera, congelado]
+
+  lapices_arte:
+    nombre: 🎁 Lápices y sets de arte
+    buscar: [lapices de colores, set de arte niños, lapices scripto, set de dibujo infantil]
+    incluir: [lapiz, lápiz, lapices, lápices, scripto, plumon, plumón, plumones, crayon, crayones, set de arte, acuarela]
+    incluir_tambien: [color, colores, niño, infantil, arte, set, kit, dibujo, estuche]
+    excluir: [labial, delineador, cejas, ojos, maquillaje, pizarra blanca]
+
+  kit_experimentos:
+    nombre: 🎁 Kits de experimentos y ciencia
+    buscar: [kit de experimentos, kit de ciencia niños, laboratorio ciencia niños, juego de ciencia]
+    incluir: [experimento, experimentos, ciencia, cientifico, científico, laboratorio, stem, quimica, química]
+    incluir_tambien: [kit, set, juego, niño, kids, infantil, juguete]
+
+  arana_control_remoto:
+    nombre: 🎁 Araña a control remoto
+    buscar: [araña control remoto, araña rc, araña robot]
+    incluir: [araña, arana, tarantula, tarántula]
+    incluir_tambien: [control remoto, rc, radio control, robot]
+
+  diario_de_vida:
+    nombre: 🎁 Diario de vida
+    buscar: [diario de vida, diario con candado, diario secreto niña]
+    incluir: [diario]
+    incluir_tambien: [vida, candado, secreto, intimo, íntimo, clave]
+
+  disfraz_princesa:
+    nombre: 🎁 Vestidos y zapatos de princesa
+    buscar: [vestido de princesa, disfraz princesa, zapatos de princesa, tacos princesa niña]
+    incluir: [princesa, princess]
+    incluir_tambien: [vestido, disfraz, zapato, zapatos, tacos, tacones, zapatilla]
+
+  peppa_bluey:
+    nombre: 🎁 Peppa Pig y Bluey
+    buscar: [peppa pig juguete, juguetes bluey, bluey, peppa pig]
+    incluir: [peppa, bluey]
+    excluir: *textiles_hogar
+
+  bloques_construccion:
+    nombre: 🎁 Bloques de construcción
+    buscar: [bloques de construccion, lego duplo, mega bloks, bloques infantiles]
+    incluir: [bloque, bloques, lego, duplo, mega bloks, megabloks, construccion, construcción]
+    incluir_tambien: [juguete, niño, infantil, set, kids, lego, duplo, mega, piezas]
+    excluir: [bloqueador, hormigon, cemento, ladrillo, notas]
+
+  play_doh:
+    nombre: 🎁 Masas Play-Doh
+    buscar: [play doh, play-doh, masa para modelar, plasticina niños]
+    incluir: [play-doh, play doh, playdoh, masa para modelar, plastilina, plasticina]
+
+  perro_juguete:
+    nombre: 🎁 Perro de juguete
+    buscar: [perro de juguete, perrito interactivo, cachorro juguete, perro robot]
+    incluir: [perro, perrito, cachorro, puppy]
+    incluir_tambien: [juguete, interactivo, robot, camina, ladra, peluche, furreal]
+    excluir: [para perro, para perros, mascota, alimento, collar, cama, correa, comedero]
+
   # ---------- Viaje: CANCELADO a pedido (activa: false). Para reactivar, borra esas líneas y
   #            vuelve a poner el horario en .github/workflows/viaje.yml ----------
   maleta_cabina:

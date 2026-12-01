@@ -10,6 +10,7 @@ import argparse
 import logging
 import os
 import sys
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -111,23 +112,27 @@ def cmd_rastrear(args) -> int:
     categorias = config["productos"]["categorias"]
     fecha = args.fecha or hoy()
     con = db.conectar(RUTA_DB)
-    cliente = Cliente(pausa=args.pausa)
+    tiendas = [t for t in config["tiendas"]
+               if t.get("activa", True) and (not args.tienda or t["id"] in args.tienda)]
 
-    resumen = {}
-    for tienda in config["tiendas"]:
-        if not tienda.get("activa", True) or (args.tienda and tienda["id"] not in args.tienda):
-            continue
+    def revisar(tienda: dict) -> list[Producto]:
+        # Cada tienda con su propio cliente: se respeta la pausa entre peticiones a una misma tienda,
+        # pero varias tiendas se revisan a la vez (son sitios distintos).
         log.info("Revisando %s ...", tienda["nombre"])
         try:
-            productos = recolectar(tienda, categorias, cliente)
+            return recolectar(tienda, categorias, Cliente(pausa=args.pausa))
         except Exception:  # noqa: BLE001
             log.exception("%s: error inesperado, se continúa con la siguiente tienda", tienda["id"])
-            productos = []
-        for p in productos:
-            db.guardar(con, p, fecha)
-        con.commit()
-        resumen[tienda["nombre"]] = len(productos)
-        log.info("%s: %d productos de interés", tienda["nombre"], len(productos))
+            return []
+
+    resumen = {}
+    with ThreadPoolExecutor(max_workers=args.paralelas) as pool:
+        for tienda, productos in zip(tiendas, pool.map(revisar, tiendas)):
+            for p in productos:
+                db.guardar(con, p, fecha)
+            con.commit()
+            resumen[tienda["nombre"]] = len(productos)
+            log.info("%s: %d productos de interés", tienda["nombre"], len(productos))
 
     lista = alertas.detectar(con, fecha, config["productos"].get("umbral_descuento", 30),
                              config["productos"].get("dias_historial", 60), categorias,
@@ -347,6 +352,7 @@ def main(argv=None) -> int:
     p.add_argument("--fecha", help="fecha a registrar (AAAA-MM-DD), por defecto hoy en Chile")
     p.add_argument("--tienda", action="append", help="sólo estas tiendas (se puede repetir)")
     p.add_argument("--sin-avisos", action="store_true", help="no enviar Telegram/correo")
+    p.add_argument("--paralelas", type=int, default=6, help="tiendas revisadas a la vez (cada una con su pausa)")
     p.set_defaults(func=cmd_rastrear)
 
     p = sub.add_parser("probar")

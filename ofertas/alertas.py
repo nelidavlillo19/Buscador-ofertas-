@@ -7,6 +7,7 @@ import smtplib
 import sqlite3
 import statistics
 from html import escape
+from urllib.parse import urlencode
 from dataclasses import dataclass
 from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
@@ -238,7 +239,12 @@ def insignia(a: Alerta) -> str:
     return f"-{a.descuento:.0f}%" if a.descuento >= 1 else "precio bajo"
 
 
-def _fila_html(a: Alerta, categorias: dict, nombres: dict) -> str:
+def enlace_panel(url_panel: str, **params) -> str:
+    """Dirección del panel abierta en un producto (p=), una categoría (cat=) o con ofertas (d=1)."""
+    return f"{url_panel}#{urlencode(params)}" if url_panel else ""
+
+
+def _fila_html(a: Alerta, categorias: dict, nombres: dict, url_panel: str = "") -> str:
     etiquetas = {"declarado": "descuento de la tienda", "historico": "más barato que lo habitual",
                  "precio_bajo": "precio bajo", "por_unidad": "precio por unidad", "bien_evaluada": "bien evaluada"}
     cat = categorias.get(a.categoria, {}).get("nombre", a.categoria)
@@ -252,6 +258,7 @@ def _fila_html(a: Alerta, categorias: dict, nombres: dict) -> str:
   <span style="font-size:17px;font-weight:bold">{_clp(a.precio)}</span>{antes}<br>
   <span style="color:#52514e;font-size:13px">{escape(nombres.get(a.tienda, a.tienda))} · {escape(cat)} · {etiquetas[a.tipo]}</span>
   {f'<br><span style="color:#7a7974;font-size:12px">{escape(a.nota)}</span>' if a.nota else ""}
+  {f'<br><a href="{escape(enlace_panel(url_panel, p=a.producto_id))}" style="color:#2a78d6;font-size:13px">📈 Ver gráfico de precios y comparar</a>' if url_panel else ""}
 </td></tr>"""
 
 
@@ -350,16 +357,18 @@ def resumen_diario(alertas: list[Alerta], fecha: str, categorias: dict, tiendas:
                  f'border-radius:8px;text-decoration:none;display:inline-block">Ver panel con gráficos y todos los precios</a></p>')
     if nuevas:
         h.append('<h3>🆕 Ofertas nuevas de hoy</h3><table style="border-collapse:collapse;width:100%">'
-                 + "".join(_fila_html(a, categorias, nombres) for a in nuevas) + "</table>")
+                 + "".join(_fila_html(a, categorias, nombres, url_panel) for a in nuevas) + "</table>")
     else:
         h.append("<p>Hoy no aparecieron ofertas nuevas; estas son las mejores que siguen vigentes.</p>")
     if vigentes:
         h.append("<h3>⭐ Mejores ofertas vigentes por categoría</h3>")
     for cid in sorted(vigentes, key=lambda c: (not categorias.get(c, {}).get("destacar"),
                                                orden.index(c) if c in orden else 99)):
-        h.append(f'<h4 style="margin:16px 0 4px">{escape(categorias.get(cid, {}).get("nombre", cid))}</h4>'
+        ver = (f' <a href="{escape(enlace_panel(url_panel, cat=cid, d=1))}" style="color:#2a78d6;font-size:13px;'
+               f'font-weight:normal">· ver todas y comparar</a>') if url_panel else ""
+        h.append(f'<h4 style="margin:16px 0 4px">{escape(categorias.get(cid, {}).get("nombre", cid))}{ver}</h4>'
                  '<table style="border-collapse:collapse;width:100%">'
-                 + "".join(_fila_html(a, categorias, nombres) for a in vigentes[cid]) + "</table>")
+                 + "".join(_fila_html(a, categorias, nombres, url_panel) for a in vigentes[cid]) + "</table>")
     h.append(_vigilancia_html(vig or {}, nombres))
     h.append(f'<h3>Tiendas revisadas</h3><table style="border-collapse:collapse;font-size:14px">{filas_tiendas}</table>')
     h.append("</div>")
@@ -458,7 +467,7 @@ def correo_urgente(lista: list[Alerta], fecha: str, categorias: dict, nombres: d
              f'border-radius:8px;text-decoration:none">Ver panel con gráficos</a></p>') if url_panel else ""
     html = (f'<div style="font-family:Arial,sans-serif;max-width:600px"><h2>{escape(titulo)} · {fecha}</h2>'
             f'<table style="border-collapse:collapse;width:100%">'
-            + "".join(_fila_html(a, categorias, nombres) for a in elegidas) + f"</table>{boton}</div>")
+            + "".join(_fila_html(a, categorias, nombres, url_panel) for a in elegidas) + f"</table>{boton}</div>")
     texto = "\n".join([asunto, ""] + [f"- {a.nombre}: {_clp(a.precio)} (antes {_clp(a.referencia)}, "
                                       f"-{a.descuento:.0f}%) {a.url}" for a in elegidas]) + "\n"
     return asunto, texto, html
@@ -481,7 +490,7 @@ def reporte_grupo(con: sqlite3.Connection, fecha: str, cats: dict, nombres: dict
                  f'border-radius:8px;text-decoration:none;display:inline-block">Ver panel con gráficos</a></p>')
     if nuevas:
         h.append('<h3>🆕 Ofertas nuevas</h3><table style="border-collapse:collapse;width:100%">'
-                 + "".join(_fila_html(a, cats, nombres) for a in nuevas) + "</table>")
+                 + "".join(_fila_html(a, cats, nombres, url_panel) for a in nuevas) + "</table>")
         t += ["OFERTAS NUEVAS"] + [f"- {a.nombre}: {_clp(a.precio)} ({insignia(a)}) {a.url}" for a in nuevas] + [""]
     else:
         h.append(f"<p>No hay ofertas nuevas desde {desde}. Estos son los mejores precios de ahora:</p>")

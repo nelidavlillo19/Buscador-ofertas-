@@ -56,6 +56,24 @@ categorias:
     excluir: [perro, mascota, juguete, macetero, libro]
 
   # ---------- 🎁 Regalos (lista de diciembre). Juguetes para varias edades. ----------
+  numberblocks:
+    nombre: 🎁 Numberblocks y Alphablocks (bloques, figuras, libros, juegos)
+    umbral_descuento: 20
+    buscar: [numberblocks, number blocks, alphablocks, alpha blocks, mathlink cubes, hand2mind numberblocks,
+             libro numberblocks, colourblocks]
+    incluir: [numberblocks, numberblock, number blocks, alphablocks, alphablock, alpha blocks, colourblocks,
+              colorblocks, mathlink, hand2mind]
+
+  letras_numeros:
+    nombre: 🎁 Bloques, libros y juegos de letras y números
+    buscar: [bloques letras y numeros, abecedario didactico, libro abecedario niños, juego numeros niños,
+             letras magneticas, numeros magneticos, cubos abc, rompecabezas abecedario, libro numeros niños]
+    incluir: [letras, letra, numeros, números, abecedario, alfabeto, abc, "123", vocales, contar]
+    incluir_tambien: [bloque, bloques, cubo, cubos, libro, puzzle, rompecabeza, juego, juguete, didactic, didáctic,
+                      magnetic, magnétic, iman, imán, tarjetas, pizarra, montessori, encaje, madera, aprende]
+    excluir: [sticker de pared, vinilo, globo, timbre, mochila, polera, pijama, cumpleaños, velas, cuaderno,
+              calendario]
+
   spiderman:
     nombre: 🎁 Spiderman (juguetes, máscara, reloj, ropa)
     buscar: [spiderman, juguete spiderman, figura spiderman, mascara spiderman, reloj spiderman, pijama spiderman]

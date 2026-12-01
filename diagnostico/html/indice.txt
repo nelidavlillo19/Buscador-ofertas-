@@ -1,0 +1,2 @@
+00 403 4546 https://www.antartica.cl/graphql?query=%7Bproducts(search%3A%22numberblocks%22%2CpageSize% <- https://www.antartica.cl/graphql?query=%7Bproducts(search%3A%22numberblocks%22%2CpageSize%3A3)%7Bitems%7Bname%20url_key%20price_range%7Bminimum_price%7Bregular_price%7Bvalue%7Dfinal_price%7Bvalue%7D%7D%7D%7D%7D%7D
+01 200 375281 https://www.antartica.cl/catalogsearch/result/?q=numberblocks <- https://www.antartica.cl/catalogsearch/result/?q=numberblocks

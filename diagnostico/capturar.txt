@@ -1,9 +1,7 @@
-# más tiendas con juguetería
-https://www.hites.com/api/catalog_system/pub/products/search?ft=spiderman&_from=0&_to=2
-https://www.lapolar.cl/api/catalog_system/pub/products/search?ft=spiderman&_from=0&_to=2
-https://www.abcdin.cl/api/catalog_system/pub/products/search?ft=spiderman&_from=0&_to=2
-https://www.toysrus.cl/products.json?limit=2
-https://www.toysrus.cl/api/catalog_system/pub/products/search?ft=spiderman&_from=0&_to=2
-https://www.mattel.cl/products.json?limit=2
-https://www.lapolar.cl/search?q=spiderman
-https://www.hites.com/search?q=spiderman
+# librerías: Numberblocks
+https://www.buscalibre.cl/libros/search?q=numberblocks
+https://www.feriachilenadellibro.cl/api/catalog_system/pub/products/search?ft=numberblocks&_from=0&_to=2
+https://www.feriachilenadellibro.cl/products.json?limit=2
+https://www.antartica.cl/api/catalog_system/pub/products/search?ft=numberblocks&_from=0&_to=2
+https://www.antartica.cl/products.json?limit=2
+https://www.falabella.com/falabella-cl/search?Ntt=numberblocks

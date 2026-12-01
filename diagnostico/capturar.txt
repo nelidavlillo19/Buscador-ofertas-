@@ -1,2 +1,9 @@
-https://oxfordstore.cl/collections/aro-16/products.json?limit=250
-https://www.roda.cl/products.json?limit=250&page=2
+# más tiendas con juguetería
+https://www.hites.com/api/catalog_system/pub/products/search?ft=spiderman&_from=0&_to=2
+https://www.lapolar.cl/api/catalog_system/pub/products/search?ft=spiderman&_from=0&_to=2
+https://www.abcdin.cl/api/catalog_system/pub/products/search?ft=spiderman&_from=0&_to=2
+https://www.toysrus.cl/products.json?limit=2
+https://www.toysrus.cl/api/catalog_system/pub/products/search?ft=spiderman&_from=0&_to=2
+https://www.mattel.cl/products.json?limit=2
+https://www.lapolar.cl/search?q=spiderman
+https://www.hites.com/search?q=spiderman

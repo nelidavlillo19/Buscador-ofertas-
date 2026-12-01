@@ -1,7 +1,2 @@
-# librerías: Numberblocks
-https://www.buscalibre.cl/libros/search?q=numberblocks
-https://www.feriachilenadellibro.cl/api/catalog_system/pub/products/search?ft=numberblocks&_from=0&_to=2
-https://www.feriachilenadellibro.cl/products.json?limit=2
-https://www.antartica.cl/api/catalog_system/pub/products/search?ft=numberblocks&_from=0&_to=2
-https://www.antartica.cl/products.json?limit=2
-https://www.falabella.com/falabella-cl/search?Ntt=numberblocks
+https://www.antartica.cl/graphql?query=%7Bproducts(search%3A%22numberblocks%22%2CpageSize%3A3)%7Bitems%7Bname%20url_key%20price_range%7Bminimum_price%7Bregular_price%7Bvalue%7Dfinal_price%7Bvalue%7D%7D%7D%7D%7D%7D
+https://www.antartica.cl/catalogsearch/result/?q=numberblocks

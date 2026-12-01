@@ -1,6 +1,0 @@
-00 403 520 https://www.buscalibre.cl/libros/search?q=numberblocks <- https://www.buscalibre.cl/libros/search?q=numberblocks
-01 ERROR ConnectTimeout https://www.feriachilenadellibro.cl/api/catalog_system/pub/products/search?ft=numberblocks&_from=0&_to=2
-02 ERROR ConnectTimeout https://www.feriachilenadellibro.cl/products.json?limit=2
-03 404 620059 https://www.antartica.cl/api/catalog_system/pub/products/search?ft=numberblocks&_from=0&_t <- https://www.antartica.cl/api/catalog_system/pub/products/search?ft=numberblocks&_from=0&_to=2
-04 404 614968 https://www.antartica.cl/products.json?limit=2 <- https://www.antartica.cl/products.json?limit=2
-05 200 1943889 https://www.falabella.com/falabella-cl/search?Ntt=numberblocks <- https://www.falabella.com/falabella-cl/search?Ntt=numberblocks

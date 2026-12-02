@@ -1,0 +1,6 @@
+00 403 5974 https://www.decathlon.cl/api/catalog_system/pub/products/search?ft=sandalia&_from=0&_to=2 <- https://www.decathlon.cl/api/catalog_system/pub/products/search?ft=sandalia&_from=0&_to=2
+01 403 5751 https://www.decathlon.cl/products.json?limit=2 <- https://www.decathlon.cl/products.json?limit=2
+02 403 5803 https://www.decathlon.cl/search?Ntt=sandalia%20ni%C3%B1o <- https://www.decathlon.cl/search?Ntt=sandalia%20ni%C3%B1o
+03 404 426811 https://www.tricot.cl/error-404 <- https://www.tricot.cl/api/catalog_system/pub/products/search?ft=sandalia%20ni%C3%B1a&_from=0&_to=49
+04 404 426811 https://www.tricot.cl/error-404 <- https://www.tricot.cl/products.json?limit=2
+05 200 1169194 https://www.tricot.cl/ <- https://www.tricot.cl/

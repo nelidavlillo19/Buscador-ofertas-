@@ -1,3 +1,0 @@
-00 ERROR RetryError https://www.tricot.cl/search?q=sandalia%20ni%C3%B1a
-01 404 426811 https://www.tricot.cl/error-404 <- https://www.tricot.cl/busqueda?q=sandalia%20ni%C3%B1o
-02 ERROR RetryError https://www.tricot.cl/search?q=zapatilla%20de%20agua

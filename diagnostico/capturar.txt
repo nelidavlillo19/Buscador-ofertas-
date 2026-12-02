@@ -1,7 +1,3 @@
-# Decathlon y Tricot
-https://www.decathlon.cl/api/catalog_system/pub/products/search?ft=sandalia&_from=0&_to=2
-https://www.decathlon.cl/products.json?limit=2
-https://www.decathlon.cl/search?Ntt=sandalia%20ni%C3%B1o
-https://www.tricot.cl/api/catalog_system/pub/products/search?ft=sandalia%20ni%C3%B1a&_from=0&_to=49
-https://www.tricot.cl/products.json?limit=2
-https://www.tricot.cl/
+https://www.tricot.cl/search?q=sandalia%20ni%C3%B1a
+https://www.tricot.cl/busqueda?q=sandalia%20ni%C3%B1o
+https://www.tricot.cl/search?q=zapatilla%20de%20agua

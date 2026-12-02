@@ -97,6 +97,14 @@ tiendas:
     # sin calzado_ergonomico: aquí tomaba todos los zapatos de niño
     categorias: [traje_bano_nina_t2, traje_bano_nino_t6, ropa_nina_t2, ropa_nino_t6, calzado_mujer]
 
+  - id: ficcus
+    nombre: Ficcus
+    url: https://www.ficcus.cl
+    plataforma: vtex
+    catalogo_completo: true
+    orden_catalogo: OrderByBestDiscountDESC   # más de 2.400 productos: primero los más rebajados
+    categorias: [traje_bano_nina_t2, traje_bano_nino_t6, ropa_nina_t2, ropa_nino_t6]
+
   - id: miniso
     nombre: Miniso
     url: https://www.miniso.cl

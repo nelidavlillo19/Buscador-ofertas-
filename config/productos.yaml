@@ -555,6 +555,7 @@ categorias:
     incluir: [traje de bano, traje bano, short de bano, bañador, banador, uv, swim]
     incluir_tambien: [niño, nino, boy]
     tallas: ["5", "5A", "5 años", "5T", "6", "6A", "6 años", "6T"]
+    excluir: [bebe, bebé, meses]   # ropa de bebé: su "talla 6" son 6 meses
 
   ropa_nina_t2:
     nombre: Ropa de niña talla 2
@@ -567,7 +568,7 @@ categorias:
     nombre: Ropa de niño talla 5-6
     buscar: [polera niño, pantalon niño, poleron niño, pijama niño, short niño]
     incluir: [niño, nino, boy]
-    excluir: [zapat, calzado, bota, sandalia]
+    excluir: [bebe, bebé, meses, zapat, calzado, bota, sandalia]
     tallas: ["5", "5A", "5 años", "5T", "6", "6A", "6 años", "6T"]
 
   crema_cuerpo_ninos:

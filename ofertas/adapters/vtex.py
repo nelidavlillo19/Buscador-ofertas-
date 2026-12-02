@@ -73,6 +73,10 @@ class Vtex(Adaptador):
     def catalogo(self) -> list[Producto]:
         # secciones: rutas de categoría (p. ej. "551403/551406") para recorrer sólo esas partes de la tienda
         filtros = [f"&fq=C:/{s.strip('/')}/" for s in self.tienda.get("secciones") or []] or [""]
+        # orden_catalogo: p. ej. OrderByBestDiscountDESC, para que el tope de 2.500 productos de VTEX
+        # deje fuera lo menos rebajado y no las ofertas
+        if self.tienda.get("orden_catalogo"):
+            filtros = [f + f"&O={self.tienda['orden_catalogo']}" for f in filtros]
         productos = []
         for filtro in filtros:
             for desde in range(0, MAX_CATALOGO, TAMANO_PAGINA):

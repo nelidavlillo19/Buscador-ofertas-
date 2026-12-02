@@ -21,7 +21,7 @@ tiendas:
     url: https://www.pichintun.com
     plataforma: auto
     catalogo_completo: true
-    categorias: [traje_bano_nina_t2, traje_bano_nino_t6, ropa_nina_t2, ropa_nino_t6, calzado_ergonomico,
+    categorias: [sandalias_agua_ninos, traje_bano_nina_t2, traje_bano_nino_t6, ropa_nina_t2, ropa_nino_t6, calzado_ergonomico,
                  juguetes_ninos]
 
   - id: colloky
@@ -29,7 +29,7 @@ tiendas:
     url: https://www.colloky.cl
     plataforma: auto
     catalogo_completo: false
-    categorias: [traje_bano_nina_t2, traje_bano_nino_t6, ropa_nina_t2, ropa_nino_t6, calzado_ergonomico,
+    categorias: [sandalias_agua_ninos, traje_bano_nina_t2, traje_bano_nino_t6, ropa_nina_t2, ropa_nino_t6, calzado_ergonomico,
                  juguetes_ninos]
 
   - id: umababy
@@ -87,7 +87,7 @@ tiendas:
     catalogo_completo: true
     # Su buscador no entiende "niña"/"niño": se recorren estas secciones completas.
     secciones: ["551403/551406", "551403/551409", "7902575/551408", "551401/551440"]  # niña 2-8, niño 2-8, bebé niña, zapatos mujer
-    categorias: [traje_bano_nina_t2, traje_bano_nino_t6, ropa_nina_t2, ropa_nino_t6, calzado_mujer]
+    categorias: [sandalias_agua_ninos, traje_bano_nina_t2, traje_bano_nino_t6, ropa_nina_t2, ropa_nino_t6, calzado_mujer]
 
   - id: limonada
     nombre: Limonada
@@ -103,7 +103,7 @@ tiendas:
     plataforma: vtex
     catalogo_completo: true
     orden_catalogo: OrderByBestDiscountDESC   # más de 2.400 productos: primero los más rebajados
-    categorias: [traje_bano_nina_t2, traje_bano_nino_t6, ropa_nina_t2, ropa_nino_t6]
+    categorias: [sandalias_agua_ninos, traje_bano_nina_t2, traje_bano_nino_t6, ropa_nina_t2, ropa_nino_t6]
 
   - id: miniso
     nombre: Miniso
@@ -144,7 +144,7 @@ tiendas:
     url: https://www.hites.com
     plataforma: jsonld
     ruta_busqueda: /busqueda?q={q}
-    categorias: [numberblocks, letras_numeros, spiderman, superheroes, munecas, maquillaje_ninas, accesorios_ninas, pulseras_collares, autos_juguete, pelotas, juegos_encaje, juguetes_sensoriales, herramientas_juguete, camara_infantil, peluche_navidad, peluche_dumpling, lapices_arte, kit_experimentos, arana_control_remoto, diario_de_vida, disfraz_princesa, peppa_bluey, bloques_construccion, play_doh, perro_juguete]
+    categorias: [sandalias_agua_ninos, numberblocks, letras_numeros, spiderman, superheroes, munecas, maquillaje_ninas, accesorios_ninas, pulseras_collares, autos_juguete, pelotas, juegos_encaje, juguetes_sensoriales, herramientas_juguete, camara_infantil, peluche_navidad, peluche_dumpling, lapices_arte, kit_experimentos, arana_control_remoto, diario_de_vida, disfraz_princesa, peppa_bluey, bloques_construccion, play_doh, perro_juguete]
 
   - id: decathlon
     nombre: Decathlon
@@ -191,7 +191,7 @@ tiendas:
     nombre: Falabella
     url: https://www.falabella.com/falabella-cl
     plataforma: falabella
-    categorias: [numberblocks, letras_numeros, spiderman, superheroes, munecas, maquillaje_ninas, accesorios_ninas, pulseras_collares, autos_juguete, pelotas, juegos_encaje, juguetes_sensoriales, herramientas_juguete, camara_infantil, peluche_navidad, peluche_dumpling, lapices_arte, kit_experimentos, arana_control_remoto, diario_de_vida, disfraz_princesa, peppa_bluey, bloques_construccion, play_doh, perro_juguete,
+    categorias: [sandalias_agua_ninos, numberblocks, letras_numeros, spiderman, superheroes, munecas, maquillaje_ninas, accesorios_ninas, pulseras_collares, autos_juguete, pelotas, juegos_encaje, juguetes_sensoriales, herramientas_juguete, camara_infantil, peluche_navidad, peluche_dumpling, lapices_arte, kit_experimentos, arana_control_remoto, diario_de_vida, disfraz_princesa, peppa_bluey, bloques_construccion, play_doh, perro_juguete,
                  bicicleta_nino_marcas_retail, bicicleta_aro16, trekking_calzado_mujer, trekking_polera_mujer, trekking_pantalon_mujer, trekking, maleta_cabina, organizadores_equipaje, banano_documentos, jugo_naranja_quillayes, jugo_naranja, mini_color_stack, mr_bubble, focuswing, nee_doh, super_mario_juguetes, nenuco, cocina_juguete_madera, cocina_juguete, kh7_quitamanchas, snacks_bebe_marcas, pelicula_polaroid, hot_wheels_mario_kart, cuboro, juegos_escalada, sillas_infantiles, marcos_fotos, panales_pampers_xxg, cargador_portatil, pelicula_instax_mini]
 
   # ---------- Construcción / pinturas ----------
@@ -281,7 +281,7 @@ tiendas:
     nombre: Líder
     url: https://super.lider.cl
     plataforma: walmart
-    categorias: [numberblocks, letras_numeros, spiderman, superheroes, munecas, maquillaje_ninas, accesorios_ninas, pulseras_collares, autos_juguete, pelotas, juegos_encaje, juguetes_sensoriales, herramientas_juguete, camara_infantil, peluche_navidad, peluche_dumpling, lapices_arte, kit_experimentos, arana_control_remoto, diario_de_vida, disfraz_princesa, peppa_bluey, bloques_construccion, play_doh, perro_juguete,
+    categorias: [sandalias_agua_ninos, numberblocks, letras_numeros, spiderman, superheroes, munecas, maquillaje_ninas, accesorios_ninas, pulseras_collares, autos_juguete, pelotas, juegos_encaje, juguetes_sensoriales, herramientas_juguete, camara_infantil, peluche_navidad, peluche_dumpling, lapices_arte, kit_experimentos, arana_control_remoto, diario_de_vida, disfraz_princesa, peppa_bluey, bloques_construccion, play_doh, perro_juguete,
                  bicicleta_nino_marcas_retail, bicicleta_aro16, trekking_calzado_mujer, trekking_polera_mujer, trekking_pantalon_mujer, trekking, maleta_cabina, organizadores_equipaje, banano_documentos, yoguito, jugo_naranja_quillayes, jugo_naranja, panales_pampers_xxg, snacks_bebe_marcas, compotas, jugos_sin_azucar,
                  cereales_infantiles, barritas, galletas_colacion, cafe_grano, alimento_mascotas, crema_cuerpo_ninos,
                  kh7_quitamanchas, mr_bubble, nenuco]
@@ -291,7 +291,7 @@ tiendas:
     url: https://www.tottus.cl/tottus-cl
     plataforma: falabella   # mismo sistema que Falabella
     ruta_busqueda: /buscar?Ntt={q}
-    categorias: [numberblocks, letras_numeros, spiderman, superheroes, munecas, maquillaje_ninas, accesorios_ninas, pulseras_collares, autos_juguete, pelotas, juegos_encaje, juguetes_sensoriales, herramientas_juguete, camara_infantil, peluche_navidad, peluche_dumpling, lapices_arte, kit_experimentos, arana_control_remoto, diario_de_vida, disfraz_princesa, peppa_bluey, bloques_construccion, play_doh, perro_juguete,
+    categorias: [sandalias_agua_ninos, numberblocks, letras_numeros, spiderman, superheroes, munecas, maquillaje_ninas, accesorios_ninas, pulseras_collares, autos_juguete, pelotas, juegos_encaje, juguetes_sensoriales, herramientas_juguete, camara_infantil, peluche_navidad, peluche_dumpling, lapices_arte, kit_experimentos, arana_control_remoto, diario_de_vida, disfraz_princesa, peppa_bluey, bloques_construccion, play_doh, perro_juguete,
                  bicicleta_nino_marcas_retail, bicicleta_aro16, trekking_calzado_mujer, trekking_polera_mujer, trekking_pantalon_mujer, trekking, maleta_cabina, organizadores_equipaje, banano_documentos, yoguito, jugo_naranja_quillayes, jugo_naranja, panales_pampers_xxg, snacks_bebe_marcas, compotas, jugos_sin_azucar,
                  cereales_infantiles, barritas, galletas_colacion, cafe_grano, alimento_mascotas, crema_cuerpo_ninos,
                  kh7_quitamanchas, mr_bubble, nenuco]

@@ -55,6 +55,20 @@ categorias:
     incluir_tambien: [mochila, baston, bastón]
     excluir: [perro, mascota, juguete, macetero, libro]
 
+  # Sandalias y zapatillas de agua de niño y niña, todas las tallas: avisa todo lo que cueste $6.500 o menos,
+  # esté o no en oferta (y también ofertas de 30%+ sobre precios mayores).
+  sandalias_agua_ninos:
+    nombre: 🩴 Sandalias y zapatillas de agua niño/niña (hasta $6.500)
+    buscar: [sandalia niño, sandalia niña, zapatilla de agua niño, zapatilla de agua niña, zapato de agua niños,
+             chala niño, chala niña, hawaiana niño, hawaiana niña]
+    incluir: [sandalia, sandalias, chala, chalas, hawaiana, hawaianas, ojota, ojotas, zapatilla de agua,
+              zapatillas de agua, zapato de agua, zapatos de agua, aqua shoe, water shoe, zapatilla acuatica,
+              zapatilla acuática, calzado acuatico, calzado acuático, slide]
+    incluir_tambien: [niño, nino, niña, nina, niños, ninos, niñas, ninas, kids, kid, infantil, junior, boy, boys,
+                      girl, girls, bebe, bebé, baby, toddler, escolar]
+    excluir: [mujer, hombre, adulto, dama, varon, varón, mochila, para perro]
+    alerta_precio_maximo: 6500
+
   # ---------- 🎁 Regalos (lista de diciembre). Juguetes para varias edades. ----------
   numberblocks:
     nombre: 🎁 Numberblocks y Alphablocks (bloques, figuras, libros, juegos)

@@ -383,3 +383,17 @@ def test_reporte_agrupado_bicicletas(tmp_path, monkeypatch):
     assert cli.main(["reporte-agrupado", "bicicletas", "--sin-avisos"]) == 0
     estado = (tmp_path / "ESTADO_BICICLETAS.md").read_text()
     assert "Ofertas de los últimos 4 días: 1" in estado
+
+
+def test_sandalias_ninos_avisa_bajo_6500_sin_oferta(tmp_path):
+    cats = yaml.safe_load((Path(__file__).parent.parent / "config/productos.yaml").read_text())["categorias"]
+    cat = cats["sandalias_agua_ninos"]
+    assert aplicar_filtro(Producto("h", "1", "Zapatilla De Agua Infantil Wetland", "u", 3000), cat)
+    assert not aplicar_filtro(Producto("h", "2", "Sandalia Mujer Café", "u", 3000), cat)
+    con = db.conectar(tmp_path / "x.sqlite")
+    for sku, precio in (("barata", 4990), ("cara", 12990)):
+        p = Producto("hites", sku, "Sandalia Niña Rosado", "u", precio)
+        p.categoria = "sandalias_agua_ninos"
+        db.guardar(con, p, "2026-12-02")
+    res = alertas.detectar(con, "2026-12-02", 30, 60, cats)
+    assert {(a.producto_id, a.tipo) for a in res} == {("hites:barata", "precio_bajo")}

@@ -1,5 +1,7 @@
-# Ficcus
-https://www.ficcus.cl/products.json?limit=250
-https://ficcus.cl/products.json?limit=250&page=2
-https://www.ficcus.cl/api/catalog_system/pub/products/search?_from=0&_to=2
-https://www.ficcus.cl/
+# Ficcus por descuento
+https://www.ficcus.cl/api/catalog_system/pub/products/search?O=OrderByBestDiscountDESC&_from=0&_to=49
+https://www.ficcus.cl/api/catalog_system/pub/products/search?O=OrderByBestDiscountDESC&_from=50&_to=99
+https://www.ficcus.cl/api/catalog_system/pub/products/search?O=OrderByBestDiscountDESC&_from=100&_to=149
+https://www.ficcus.cl/api/catalog_system/pub/products/search?O=OrderByBestDiscountDESC&_from=150&_to=199
+https://www.ficcus.cl/api/catalog_system/pub/products/search?_from=2400&_to=2401
+https://www.ficcus.cl/api/catalog_system/pub/products/search?_from=1000&_to=1001

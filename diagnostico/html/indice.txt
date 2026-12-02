@@ -1,0 +1,6 @@
+00 206 1735968 https://www.ficcus.cl/api/catalog_system/pub/products/search?O=OrderByBestDiscountDESC&_fr <- https://www.ficcus.cl/api/catalog_system/pub/products/search?O=OrderByBestDiscountDESC&_from=0&_to=49
+01 206 1534569 https://www.ficcus.cl/api/catalog_system/pub/products/search?O=OrderByBestDiscountDESC&_fr <- https://www.ficcus.cl/api/catalog_system/pub/products/search?O=OrderByBestDiscountDESC&_from=50&_to=99
+02 206 1978477 https://www.ficcus.cl/api/catalog_system/pub/products/search?O=OrderByBestDiscountDESC&_fr <- https://www.ficcus.cl/api/catalog_system/pub/products/search?O=OrderByBestDiscountDESC&_from=100&_to=149
+03 206 1766904 https://www.ficcus.cl/api/catalog_system/pub/products/search?O=OrderByBestDiscountDESC&_fr <- https://www.ficcus.cl/api/catalog_system/pub/products/search?O=OrderByBestDiscountDESC&_from=150&_to=199
+04 206 100703 https://www.ficcus.cl/api/catalog_system/pub/products/search?_from=2400&_to=2401 <- https://www.ficcus.cl/api/catalog_system/pub/products/search?_from=2400&_to=2401
+05 206 91595 https://www.ficcus.cl/api/catalog_system/pub/products/search?_from=1000&_to=1001 <- https://www.ficcus.cl/api/catalog_system/pub/products/search?_from=1000&_to=1001

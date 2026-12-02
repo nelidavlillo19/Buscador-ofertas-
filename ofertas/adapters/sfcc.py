@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import html
+import json
 import re
 from urllib.parse import quote, urljoin
 
@@ -89,3 +90,34 @@ class Ahumada(Adaptador):
     def buscar(self, termino: str) -> list[Producto]:
         r = self.cliente.get(f"{self.url}/search?q={quote(termino)}")
         return extraer_ahumada(r.text, self.id, self.url) if r is not None else []
+
+
+def extraer_tricot(pagina: str, tienda: str, base: str) -> list[Producto]:
+    """Tricot: cada producto trae sus datos de analítica (data-ga) con nombre, precio y descuento."""
+    productos, vistos = [], set()
+    for bloque in re.split(r'<div class="product h-100" data-pid="', pagina)[1:]:
+        pid = bloque.split('"', 1)[0]
+        ga = re.search(r'data-ga="([^"]+)"', bloque)
+        enlace = re.search(r'<a href="([^"]+\.html)"', bloque)
+        if pid in vistos or not ga or not enlace:
+            continue
+        try:
+            item = json.loads(html.unescape(ga.group(1)))["ecommerce"]["items"][0]
+            precio = float(item["price"])
+        except (ValueError, KeyError, IndexError, TypeError):
+            continue
+        vistos.add(pid)
+        descuento = float(item.get("discount") or 0)
+        imagen = re.search(r'data-src="([^"]+)"', bloque)
+        productos.append(Producto(
+            tienda=tienda, sku=pid, nombre=item.get("item_name", ""), url=urljoin(base + "/", enlace.group(1)),
+            precio=precio, precio_lista=precio + descuento if descuento > 0 else None,
+            marca=item.get("item_brand", ""), imagen=html.unescape(imagen.group(1)) if imagen else "",
+        ))
+    return productos
+
+
+class Tricot(Adaptador):
+    def buscar(self, termino: str) -> list[Producto]:
+        r = self.cliente.get(f"{self.url}/resultado-busqueda?q={quote(termino)}&sz=96")
+        return extraer_tricot(r.text, self.id, self.url) if r is not None else []

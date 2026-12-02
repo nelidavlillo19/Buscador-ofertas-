@@ -146,11 +146,19 @@ tiendas:
     ruta_busqueda: /busqueda?q={q}
     categorias: [sandalias_agua_ninos, numberblocks, letras_numeros, spiderman, superheroes, munecas, maquillaje_ninas, accesorios_ninas, pulseras_collares, autos_juguete, pelotas, juegos_encaje, juguetes_sensoriales, herramientas_juguete, camara_infantil, peluche_navidad, peluche_dumpling, lapices_arte, kit_experimentos, arana_control_remoto, diario_de_vida, disfraz_princesa, peppa_bluey, bloques_construccion, play_doh, perro_juguete]
 
+  # Tricot (Salesforce): su buscador es /resultado-busqueda; los datos vienen en cada producto (data-ga).
+  # Sin ropa: sus resultados no traen tallas y llegarían prendas de todas las tallas.
+  - id: tricot
+    nombre: Tricot
+    url: https://www.tricot.cl
+    plataforma: tricot
+    categorias: [sandalias_agua_ninos]
+
   - id: decathlon
     nombre: Decathlon
     url: https://www.decathlon.cl
     plataforma: auto
-    # Protegida por Cloudflare ("Un momento..."): bloquea incluso con navegador real (403).
+    # Protegida por Cloudflare ("Un momento..."): bloquea incluso con navegador real (403). Revisado de nuevo 2026-12.
     activa: false
     categorias: [trekking_calzado_mujer, trekking_polera_mujer, trekking_pantalon_mujer, trekking, maleta_cabina, organizadores_equipaje, banano_documentos]
 

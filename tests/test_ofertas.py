@@ -397,3 +397,15 @@ def test_sandalias_ninos_avisa_bajo_6500_sin_oferta(tmp_path):
         db.guardar(con, p, "2026-12-02")
     res = alertas.detectar(con, "2026-12-02", 30, 60, cats)
     assert {(a.producto_id, a.tipo) for a in res} == {("hites:barata", "precio_bajo")}
+
+
+def test_tricot_lee_data_ga():
+    from ofertas.adapters.sfcc import extraer_tricot
+    ga = ('{&quot;ecommerce&quot;:{&quot;items&quot;:[{&quot;item_id&quot;:&quot;412970&quot;,&quot;item_name&quot;:'
+          '&quot;Sandalia infantil (24 a 29) cupcake&quot;,&quot;discount&quot;:9000,&quot;item_brand&quot;:&quot;Coogi&quot;,'
+          '&quot;price&quot;:2990}]}}')
+    pagina = (f'<div class="product h-100" data-pid="412970"><a href="/sandalia-infantil-412970.html">'
+              f'<img data-src="https://x/i.jpg" data-ga="{ga}"></a></div>')
+    p = extraer_tricot(pagina, "tricot", "https://www.tricot.cl")[0]
+    assert (p.sku, p.precio, p.precio_lista, p.marca) == ("412970", 2990, 11990, "Coogi")
+    assert p.url == "https://www.tricot.cl/sandalia-infantil-412970.html"

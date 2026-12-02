@@ -1,2 +1,5 @@
-https://www.antartica.cl/graphql?query=%7Bproducts(search%3A%22numberblocks%22%2CpageSize%3A3)%7Bitems%7Bname%20url_key%20price_range%7Bminimum_price%7Bregular_price%7Bvalue%7Dfinal_price%7Bvalue%7D%7D%7D%7D%7D%7D
-https://www.antartica.cl/catalogsearch/result/?q=numberblocks
+# Ficcus
+https://www.ficcus.cl/products.json?limit=250
+https://ficcus.cl/products.json?limit=250&page=2
+https://www.ficcus.cl/api/catalog_system/pub/products/search?_from=0&_to=2
+https://www.ficcus.cl/

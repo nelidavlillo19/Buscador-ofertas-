@@ -1,0 +1,4 @@
+00 200 945801 https://www.ficcus.cl/products.json?limit=250 <- https://www.ficcus.cl/products.json?limit=250
+01 ERROR ConnectTimeout https://ficcus.cl/products.json?limit=250&page=2
+02 206 199746 https://www.ficcus.cl/api/catalog_system/pub/products/search?_from=0&_to=2 <- https://www.ficcus.cl/api/catalog_system/pub/products/search?_from=0&_to=2
+03 200 2414577 https://www.ficcus.cl/ <- https://www.ficcus.cl/

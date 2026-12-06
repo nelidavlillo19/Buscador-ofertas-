@@ -1,29 +1,29 @@
-# Última revisión: 2026-12-05
+# Última revisión: 2026-12-06
 
-- Hora: 13:36 (Chile)
-- Ofertas encontradas: 3226 (254 nuevas)
-- Avisos: correo enviado (105 ofertas nuevas)
+- Hora: 13:37 (Chile)
+- Ofertas encontradas: 3164 (190 nuevas)
+- Avisos: correo enviado (94 ofertas nuevas)
 
 | Tienda | Productos |
 |---|---|
 | Pichintun | 659 |
-| Colloky | 423 |
+| Colloky | 424 |
 | Uma Baby | 608 |
-| Casa Ideas | 200 |
-| IKEA | 300 |
-| SuperZoo | 224 |
+| Casa Ideas | 202 |
+| IKEA | 297 |
+| SuperZoo | 225 |
 | Fernapet | 163 |
 | Casa Royal | 97 |
-| H&M | 1228 |
-| Limonada | 683 |
-| Ficcus | 773 |
-| Miniso | 256 |
+| H&M | 1237 |
+| Limonada | 677 |
+| Ficcus | 776 |
+| Miniso | 255 |
 | Roda | 9 |
 | Kugan | 11 |
 | Oxford | 4 |
-| Hites | 695 |
+| Hites | 689 |
 | Tricot | 44 |
-| Falabella | 4084 |
+| Falabella | 4089 |
 | Sodimac | 85 |
 | Kuna Foods | 82 |
 | Eaty | 16 |

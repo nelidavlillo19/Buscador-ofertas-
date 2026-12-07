@@ -71,6 +71,16 @@ class Shopify(Adaptador):
             productos += [p for p in map(self._producto, lote) if p]
         return productos
 
+    def seguidos(self) -> list[Producto]:
+        """Productos puntuales que la familia sigue (tiendas.yaml: seguir: [handle, ...])."""
+        productos = []
+        for handle in self.tienda.get("seguir") or []:
+            datos = self.cliente.json(f"{self.url}/products/{handle}.js")  # .js trae stock y precio en centavos
+            p = self._producto(datos, centavos=True) if isinstance(datos, dict) else None
+            if p:
+                productos.append(p)
+        return productos
+
     def buscar(self, termino: str) -> list[Producto]:
         url = (f"{self.url}/search/suggest.json?q={quote(termino)}"
                "&resources[type]=product&resources[limit]=10")

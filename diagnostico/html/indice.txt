@@ -1,6 +1,0 @@
-00 200 8057 https://oxfordstore.cl/products/bicicleta-infantil-spine-aro-16-1v.json <- https://oxfordstore.cl/products/bicicleta-infantil-spine-aro-16-1v.json
-01 200 5880 https://lubabycas.cl/products/bicicleta-infantil-5-9-anos-aro-18-lubabycas-rosada-biciantu <- https://lubabycas.cl/products/bicicleta-infantil-5-9-anos-aro-18-lubabycas-rosada-biciantule18rosada.json
-02 200 5362 https://www.fullbike.cl/products/bicicleta-raleigh-maverick-aro-16-ni-o-aluminio.json <- https://www.fullbike.cl/products/bicicleta-raleigh-maverick-aro-16-ni-o-aluminio.json
-03 200 1258555 https://www.fullbike.cl/products.json?limit=250 <- https://www.fullbike.cl/products.json?limit=250
-04 200 1344968 https://lubabycas.cl/products.json?limit=250 <- https://lubabycas.cl/products.json?limit=250
-05 200 515345 https://www.roda.cl/products.json?limit=250 <- https://www.roda.cl/products.json?limit=250

@@ -324,6 +324,15 @@ categorias:
     buscar: [nenuco, muñeca nenuco, nenuco unicorn birthday]
     incluir: [nenuco]
 
+  # Bicicletas puntuales que la familia piensa comprar después del 25 de diciembre (tiendas.yaml: seguir).
+  bicicletas_seguidas:
+    nombre: ⭐🚲 Bicicletas que vamos a comprar (seguimiento diario)
+    solo_seguidos: true            # sólo los productos de "seguir", nunca por búsqueda
+    destacar: true
+    umbral_descuento: 5            # cualquier baja de 5% o más
+    aviso_agrupado: bicicletas     # en el reporte de lunes y jueves
+    aviso_inmediato_desde: 15      # baja fuerte: correo inmediato
+
   # Bicicletas de marca (Roda, Kugan, Oxford, Bianchi, Totem, Strider, Woom, Early Rider), aro 14 o 16 (niño de 1,10 m), sin rueditas.
   # Sus tiendas no muestran estrellas: se avisa desde 10% de descuento.
   bicicleta_nino_marcas:

@@ -58,7 +58,7 @@ def aplicar_filtro(producto: Producto, categoria: dict) -> Producto | None:
 def clasificar(producto: Producto, categorias: dict[str, dict], permitidas: list[str] | None) -> str | None:
     """Primera categoría (en orden de configuración) que acepta el producto."""
     for cid, cat in categorias.items():
-        if permitidas and cid not in permitidas:
+        if (permitidas and cid not in permitidas) or cat.get("solo_seguidos"):
             continue
         if aplicar_filtro(producto, cat):
             return cid

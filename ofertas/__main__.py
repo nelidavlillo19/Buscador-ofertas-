@@ -94,6 +94,11 @@ def recolectar(tienda: dict, categorias: dict, cliente: Cliente) -> list[Product
                 if p.id not in encontrados and aplicar_filtro(p, cat):
                     p.categoria = cid
                     encontrados[p.id] = p
+    # productos seguidos uno a uno (p. ej. las bicicletas que se van a comprar): siempre se guardan
+    if hasattr(adaptador, "seguidos") and tienda.get("seguir"):
+        for p in adaptador.seguidos():
+            p.categoria = tienda.get("categoria_seguidos", "bicicletas_seguidas")
+            encontrados[p.id] = p
     return list(encontrados.values())
 
 

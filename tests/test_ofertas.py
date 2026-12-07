@@ -409,3 +409,14 @@ def test_tricot_lee_data_ga():
     p = extraer_tricot(pagina, "tricot", "https://www.tricot.cl")[0]
     assert (p.sku, p.precio, p.precio_lista, p.marca) == ("412970", 2990, 11990, "Coogi")
     assert p.url == "https://www.tricot.cl/sandalia-infantil-412970.html"
+
+
+def test_shopify_sigue_productos_puntuales():
+    class ClienteFalso:
+        def json(self, url):
+            assert url == "https://t.cl/products/bici-16.js"
+            return {"id": 9, "handle": "bici-16", "title": "Bicicleta Raleigh Maverick Aro 16",
+                    "variants": [{"title": "Default", "price": 11999000, "compare_at_price": 15999000, "available": True}]}
+    a = Shopify({"id": "t", "url": "https://t.cl", "seguir": ["bici-16"]}, ClienteFalso())
+    [p] = a.seguidos()
+    assert (p.precio, p.precio_lista, p.url) == (119990, 159990, "https://t.cl/products/bici-16")

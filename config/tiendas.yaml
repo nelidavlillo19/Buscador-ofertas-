@@ -136,6 +136,7 @@ tiendas:
     catalogo_completo: true
     coleccion: aro-16
     categorias: [bicicleta_nino_marcas]
+    seguir: [bicicleta-infantil-spine-aro-16-1v]
 
   # Hites: sus búsquedas traen datos de producto estándar (schema.org); no muestra el precio normal,
   # así que las ofertas se detectan contra el historial de precios.
@@ -153,6 +154,22 @@ tiendas:
     url: https://www.tricot.cl
     plataforma: tricot
     categorias: [sandalias_agua_ninos]
+
+  - id: lubabycas
+    nombre: LuBabycas
+    url: https://lubabycas.cl
+    plataforma: shopify
+    catalogo_completo: true
+    categorias: [bicicleta_nino_marcas]
+    seguir: [bicicleta-infantil-5-9-anos-aro-18-lubabycas-rosada-biciantule18rosada]
+
+  - id: fullbike
+    nombre: Fullbike
+    url: https://www.fullbike.cl
+    plataforma: shopify
+    catalogo_completo: true
+    categorias: [bicicleta_nino_marcas]
+    seguir: [bicicleta-raleigh-maverick-aro-16-ni-o-aluminio]
 
   - id: decathlon
     nombre: Decathlon

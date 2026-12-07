@@ -1,3 +1,7 @@
-https://www.tricot.cl/calzado/infantil/sandalias?sz=200
-https://www.tricot.cl/on/demandware.store/Sites-TRICOT_CL-Site/es_CL/Search-Show?q=sandalia%20ni%C3%B1o
-https://www.tricot.cl/on/demandware.store/Sites-TRICOT_CL-Site/es_CL/Search-Show?q=zapatilla%20de%20agua
+# bicicletas seguidas
+https://oxfordstore.cl/products/bicicleta-infantil-spine-aro-16-1v.json
+https://lubabycas.cl/products/bicicleta-infantil-5-9-anos-aro-18-lubabycas-rosada-biciantule18rosada.json
+https://www.fullbike.cl/products/bicicleta-raleigh-maverick-aro-16-ni-o-aluminio.json
+https://www.fullbike.cl/products.json?limit=250
+https://lubabycas.cl/products.json?limit=250
+https://www.roda.cl/products.json?limit=250

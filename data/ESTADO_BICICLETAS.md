@@ -1,11 +1,9 @@
-# 🚲 Reporte de bicicletas: 2026-12-03 (enviado 2026-12-04 05:46)
+# 🚲 Reporte de bicicletas: 2026-12-07 (enviado 2026-12-08 01:35)
 
 - Correo: correo enviado
-- Ofertas de los últimos 4 días: 49
+- Ofertas de los últimos 4 días: 18
 
-- Falabella: 85
+- Falabella: 82
 - Kugan: 11
-- Líder: 45
-- Oxford: 5
+- Oxford: 4
 - Roda: 9
-- Tottus: 1

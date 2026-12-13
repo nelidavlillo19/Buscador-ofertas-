@@ -1,31 +1,31 @@
-# Última revisión: 2026-12-12
+# Última revisión: 2026-12-13
 
-- Hora: 20:22 (Chile)
-- Ofertas encontradas: 3239 (255 nuevas)
-- Avisos: correo enviado (119 ofertas nuevas)
+- Hora: 20:06 (Chile)
+- Ofertas encontradas: 3119 (188 nuevas)
+- Avisos: correo enviado (86 ofertas nuevas) · bicicletas: correo enviado
 
 | Tienda | Productos |
 |---|---|
 | Pichintun | 659 |
-| Colloky | 448 |
+| Colloky | 450 |
 | Uma Baby | 608 |
-| Casa Ideas | 197 |
-| IKEA | 290 |
-| SuperZoo | 222 |
-| Fernapet | 160 |
+| Casa Ideas | 193 |
+| IKEA | 289 |
+| SuperZoo | 223 |
+| Fernapet | 159 |
 | Casa Royal | 100 |
-| H&M | 1166 |
-| Limonada | 544 |
-| Ficcus | 793 |
+| H&M | 1161 |
+| Limonada | 539 |
+| Ficcus | 789 |
 | Miniso | 244 |
 | Roda | 9 |
 | Kugan | 11 |
 | Oxford | 4 |
-| Hites | 727 |
+| Hites | 730 |
 | Tricot | 41 |
 | LuBabycas | 8 |
 | Fullbike | 8 |
-| Falabella | 4128 |
+| Falabella | 4073 |
 | Sodimac | 87 |
 | Kuna Foods | 82 |
 | Eaty | 17 |
@@ -33,7 +33,7 @@
 | Cruz Verde | 12 |
 | Salcobrand | 14 |
 | Farmacias Ahumada | 9 |
-| Jumbo | 747 |
+| Jumbo | 748 |
 | Santa Isabel | 0 ⚠️ |
 | Líder | 0 ⚠️ |
-| Tottus | 733 |
+| Tottus | 0 ⚠️ |

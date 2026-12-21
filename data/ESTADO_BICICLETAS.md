@@ -1,10 +1,10 @@
-# 🚲 Reporte de bicicletas: 2026-12-17 (enviado 2026-12-17 16:54)
+# 🚲 Reporte de bicicletas: 2026-12-21 (enviado 2026-12-21 19:43)
 
 - Correo: correo enviado
-- Ofertas de los últimos 4 días: 35
+- Ofertas de los últimos 4 días: 22
 
-- Falabella: 76
-- Fullbike: 7
+- Falabella: 71
+- Fullbike: 8
 - Kugan: 11
 - LuBabycas: 8
 - Oxford: 4

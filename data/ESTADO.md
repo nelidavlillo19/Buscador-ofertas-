@@ -1,31 +1,31 @@
-# Última revisión: 2026-12-21
+# Última revisión: 2026-12-22
 
-- Hora: 14:09 (Chile)
-- Ofertas encontradas: 2875 (193 nuevas)
-- Avisos: correo enviado (89 ofertas nuevas)
+- Hora: 12:15 (Chile)
+- Ofertas encontradas: 2843 (232 nuevas)
+- Avisos: correo enviado (103 ofertas nuevas)
 
 | Tienda | Productos |
 |---|---|
-| Pichintun | 658 |
-| Colloky | 420 |
+| Pichintun | 660 |
+| Colloky | 410 |
 | Uma Baby | 608 |
-| Casa Ideas | 194 |
-| IKEA | 285 |
-| SuperZoo | 225 |
+| Casa Ideas | 198 |
+| IKEA | 284 |
+| SuperZoo | 226 |
 | Fernapet | 148 |
 | Casa Royal | 100 |
-| H&M | 1145 |
-| Limonada | 514 |
-| Ficcus | 722 |
-| Miniso | 244 |
-| Roda | 7 |
+| H&M | 1114 |
+| Limonada | 419 |
+| Ficcus | 721 |
+| Miniso | 241 |
+| Roda | 6 |
 | Kugan | 11 |
 | Oxford | 4 |
-| Hites | 758 |
+| Hites | 757 |
 | Tricot | 39 |
 | LuBabycas | 8 |
 | Fullbike | 8 |
-| Falabella | 3911 |
+| Falabella | 3882 |
 | Sodimac | 85 |
 | Kuna Foods | 90 |
 | Eaty | 17 |
@@ -33,7 +33,7 @@
 | Cruz Verde | 12 |
 | Salcobrand | 14 |
 | Farmacias Ahumada | 8 |
-| Jumbo | 726 |
+| Jumbo | 727 |
 | Santa Isabel | 0 ⚠️ |
 | Líder | 0 ⚠️ |
 | Tottus | 0 ⚠️ |
